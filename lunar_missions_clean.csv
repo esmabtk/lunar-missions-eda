@@ -1,0 +1,141 @@
+mission_number,mission_name,launch_date,year,operator,country,carrier_rocket,spacecraft,mission_type,crewed,outcome,outcome_category,decade,program,description,launch_year,launch_month,launch_day,launch_day_of_week,launch_day_name
+1,Pioneer 0,1958-08-17,1958,USAF,USA,Thor DM-18 Able I,Pioneer 0,Orbiter,No,Launch failure,Failure,1950s,Pioneer,First attempted launch beyond Earth orbit; turbopump failure,1958,8,17,6,Sunday
+2,Luna E-1 No.1,1958-09-23,1958,OKB-1,Russia,Luna,Luna E-1 No.1,Impactor,No,Launch failure,Failure,1950s,Luna,Rocket disintegrated due to excessive vibration,1958,9,23,1,Tuesday
+3,Pioneer 1,1958-10-11,1958,NASA,USA,Thor DM-18 Able I,Pioneer 1,Orbiter,No,Launch failure,Failure,1950s,Pioneer,Premature second-stage cutoff due to accelerometer failure,1958,10,11,5,Saturday
+4,Luna E-1 No.2,1958-10-12,1958,OKB-1,Russia,Luna,Luna E-1 No.2,Impactor,No,Launch failure,Failure,1950s,Luna,Carrier rocket exploded due to excessive vibration,1958,10,12,6,Sunday
+5,Pioneer 2,1958-11-08,1958,NASA,USA,Thor DM-18 Able I,Pioneer 2,Orbiter,No,Launch failure,Failure,1950s,Pioneer,Premature second-stage cutoff due to erroneous command,1958,11,8,5,Saturday
+6,Luna E-1 No.3,1958-12-04,1958,OKB-1,Russia,Luna,Luna E-1 No.3,Impactor,No,Launch failure,Failure,1950s,Luna,Seal failure in hydrogen peroxide pump,1958,12,4,3,Thursday
+7,Pioneer 3,1958-12-06,1958,NASA,USA,Juno II,Pioneer 3,Flyby,No,Launch failure,Failure,1950s,Pioneer,Premature first-stage cutoff,1958,12,6,5,Saturday
+8,Luna 1,1959-01-02,1959,OKB-1,Russia,Luna,Luna 1,Impactor,No,Partial failure,Partial Failure,1950s,Luna,Guidance problem - flew past Moon instead of impacting,1959,1,2,4,Friday
+9,Pioneer 4,1959-03-03,1959,NASA,USA,Juno II,Pioneer 4,Flyby,No,Partial failure,Partial Failure,1950s,Pioneer,Flyby at greater altitude than expected,1959,3,3,1,Tuesday
+10,E-1A No.1,1959-06-18,1959,OKB-1,Russia,Luna,E-1A No.1,Impactor,No,Launch failure,Failure,1950s,Luna,Guidance system malfunction,1959,6,18,3,Thursday
+11,Luna 2,1959-09-12,1959,OKB-1,Russia,Luna,Luna 2,Impactor,No,Success,Success,1950s,Luna,First spacecraft to impact another celestial body,1959,9,12,5,Saturday
+12,Luna 3,1959-10-04,1959,OKB-1,Russia,Luna,Luna 3,Flyby,No,Success,Success,1950s,Luna,First images of the far side of the Moon,1959,10,4,6,Sunday
+13,Pioneer P-3,1959-11-26,1959,NASA,USA,Atlas-D Able,Pioneer P-3,Orbiter,No,Launch failure,Failure,1950s,Pioneer,Payload fairing disintegrated,1959,11,26,3,Thursday
+14,Luna E-3 No.1,1960-04-15,1960,OKB-1,Russia,Luna,Luna E-3 No.1,Flyby,No,Launch failure,Failure,1960s,Luna,Premature third-stage cutoff,1960,4,15,4,Friday
+15,Luna E-3 No.2,1960-04-19,1960,OKB-1,Russia,Luna,Luna E-3 No.2,Flyby,No,Launch failure,Failure,1960s,Luna,Rocket disintegrated ten seconds after launch,1960,4,19,1,Tuesday
+16,Pioneer P-30,1960-09-25,1960,NASA,USA,Atlas-D Able,Pioneer P-30,Orbiter,No,Launch failure,Failure,1960s,Pioneer,Second-stage oxidizer system malfunction,1960,9,25,6,Sunday
+17,Pioneer P-31,1960-12-15,1960,NASA,USA,Atlas-D Able,Pioneer P-31,Orbiter,No,Launch failure,Failure,1960s,Pioneer,Exploded 68 seconds after launch,1960,12,15,3,Thursday
+18,Ranger 3,1962-01-26,1962,NASA,USA,Atlas LV-3 Agena-B,Ranger 3,Impactor,No,Spacecraft failure,Failure,1960s,Ranger,Guidance problem; missed Moon,1962,1,26,4,Friday
+19,Ranger 4,1962-04-23,1962,NASA,USA,Atlas LV-3 Agena-B,Ranger 4,Impactor,No,Spacecraft failure,Failure,1960s,Ranger,Failed to deploy solar panels; impacted Moon but no data,1962,4,23,0,Monday
+20,Ranger 5,1962-10-18,1962,NASA,USA,Atlas LV-3 Agena-B,Ranger 5,Impactor,No,Spacecraft failure,Failure,1960s,Ranger,Solar panels erroneously disengaged from power system,1962,10,18,3,Thursday
+21,Luna E-6 No.2,1963-01-04,1963,OKB-1,Russia,Molniya-L,Luna E-6 No.2,Lander,No,Launch failure,Failure,1960s,Luna,Failed to depart Low Earth orbit,1963,1,4,4,Friday
+22,Luna E-6 No.3,1963-02-03,1963,OKB-1,Russia,Molniya-L,Luna E-6 No.3,Lander,No,Launch failure,Failure,1960s,Luna,Guidance failure,1963,2,3,6,Sunday
+23,Luna 4,1963-04-02,1963,OKB-1,Russia,Molniya-L,Luna 4,Lander,No,Spacecraft failure,Failure,1960s,Luna,Failed mid-course correction,1963,4,2,1,Tuesday
+24,Ranger 6,1964-01-30,1964,NASA,USA,Atlas LV-3 Agena-B,Ranger 6,Impactor,No,Spacecraft failure,Failure,1960s,Ranger,Impacted Moon but failed to return images,1964,1,30,3,Thursday
+25,Luna E-6 No.6,1964-03-21,1964,OKB-1,Russia,Molniya-M,Luna E-6 No.6,Lander,No,Launch failure,Failure,1960s,Luna,Third stage underperformed,1964,3,21,5,Saturday
+26,Luna E-6 No.5,1964-04-20,1964,OKB-1,Russia,Molniya-M,Luna E-6 No.5,Lander,No,Launch failure,Failure,1960s,Luna,Power failure caused premature shutdown,1964,4,20,0,Monday
+27,Ranger 7,1964-07-28,1964,NASA,USA,Atlas LV-3 Agena-B,Ranger 7,Impactor,No,Success,Success,1960s,Ranger,Successful impact with imaging,1964,7,28,1,Tuesday
+28,Ranger 8,1965-02-17,1965,NASA,USA,Atlas LV-3 Agena-B,Ranger 8,Impactor,No,Success,Success,1960s,Ranger,Successful impact with imaging,1965,2,17,2,Wednesday
+29,Kosmos 60,1965-03-12,1965,Lavochkin,Russia,Molniya-L,Kosmos 60,Lander,No,Launch failure,Failure,1960s,Luna,Upper stage failed to restart,1965,3,12,4,Friday
+30,Ranger 9,1965-03-21,1965,NASA,USA,Atlas LV-3 Agena-B,Ranger 9,Impactor,No,Success,Success,1960s,Ranger,Successful impact; live TV broadcast,1965,3,21,6,Sunday
+31,Luna E-6 No.8,1965-04-10,1965,Lavochkin,Russia,Molniya-L,Luna E-6 No.8,Lander,No,Spacecraft failure,Failure,1960s,Luna,Third stage failed to ignite,1965,4,10,5,Saturday
+32,Luna 5,1965-05-09,1965,Lavochkin,Russia,Molniya-M,Luna 5,Lander,No,Spacecraft failure,Failure,1960s,Luna,Gyroscope malfunction; crash-landed,1965,5,9,6,Sunday
+33,Luna 6,1965-06-08,1965,Lavochkin,Russia,Molniya-M,Luna 6,Lander,No,Spacecraft failure,Failure,1960s,Luna,Engine failed to shut down; missed Moon,1965,6,8,1,Tuesday
+34,Zond 3,1965-07-18,1965,Lavochkin,Russia,Molniya,Zond 3,Flyby,No,Success,Success,1960s,Zond,Photographed far side of the Moon,1965,7,18,6,Sunday
+35,Luna 7,1965-10-04,1965,Lavochkin,Russia,Molniya,Luna 7,Lander,No,Spacecraft failure,Failure,1960s,Luna,Attitude control failure before landing,1965,10,4,0,Monday
+36,Luna 8,1965-12-03,1965,Lavochkin,Russia,Molniya,Luna 8,Lander,No,Spacecraft failure,Failure,1960s,Luna,Landing airbag punctured,1965,12,3,4,Friday
+37,Luna 9,1966-01-31,1966,Lavochkin,Russia,Molniya-M,Luna 9,Lander,No,Success,Success,1960s,Luna,First successful soft landing on the Moon,1966,1,31,0,Monday
+38,Kosmos 111,1966-03-01,1966,Lavochkin,Russia,Molniya-M,Kosmos 111,Orbiter,No,Launch failure,Failure,1960s,Luna,Upper stage lost attitude control,1966,3,1,1,Tuesday
+39,Luna 10,1966-03-31,1966,Lavochkin,Russia,Molniya-M,Luna 10,Orbiter,No,Success,Success,1960s,Luna,First spacecraft to orbit the Moon,1966,3,31,3,Thursday
+40,Surveyor 1,1966-05-30,1966,NASA,USA,Atlas LV-3C Centaur-D,Surveyor 1,Lander,No,Success,Success,1960s,Surveyor,First US soft landing on the Moon,1966,5,30,0,Monday
+41,Explorer 33,1966-07-01,1966,NASA,USA,Delta E1,Explorer 33,Orbiter,No,Launch failure,Failure,1960s,Explorer,Failed to enter lunar orbit,1966,7,1,4,Friday
+42,Lunar Orbiter 1,1966-08-10,1966,NASA,USA,Atlas SLV-3 Agena-D,Lunar Orbiter 1,Orbiter,No,Partial failure,Partial Failure,1960s,Lunar Orbiter,Deorbited early due to lack of attitude gas,1966,8,10,2,Wednesday
+43,Luna 11,1966-08-24,1966,Lavochkin,Russia,Molniya-M,Luna 11,Orbiter,No,Partial failure,Partial Failure,1960s,Luna,Failed to return images; other instruments worked,1966,8,24,2,Wednesday
+44,Surveyor 2,1966-09-20,1966,NASA,USA,Atlas LV-3C Centaur-D,Surveyor 2,Lander,No,Spacecraft failure,Failure,1960s,Surveyor,Thruster failure during mid-course correction,1966,9,20,1,Tuesday
+45,Luna 12,1966-10-22,1966,Lavochkin,Russia,Molniya-M,Luna 12,Orbiter,No,Success,Success,1960s,Luna,Entered orbit and returned data,1966,10,22,5,Saturday
+46,Lunar Orbiter 2,1966-11-06,1966,NASA,USA,Atlas SLV-3 Agena-D,Lunar Orbiter 2,Orbiter,No,Success,Success,1960s,Lunar Orbiter,Photographic mapping mission,1966,11,6,6,Sunday
+47,Luna 13,1966-12-21,1966,Lavochkin,Russia,Molniya-M,Luna 13,Lander,No,Success,Success,1960s,Luna,Soft landed in Oceanus Procellarum,1966,12,21,2,Wednesday
+48,Lunar Orbiter 3,1967-02-05,1967,NASA,USA,Atlas SLV-3 Agena-D,Lunar Orbiter 3,Orbiter,No,Success,Success,1960s,Lunar Orbiter,Orbital photographic mapping,1967,2,5,6,Sunday
+49,Surveyor 3,1967-04-17,1967,NASA,USA,Atlas LV-3C Centaur-D,Surveyor 3,Lander,No,Success,Success,1960s,Surveyor,Soft landing; later visited by Apollo 12,1967,4,17,0,Monday
+50,Lunar Orbiter 4,1967-05-04,1967,NASA,USA,Atlas SLV-3 Agena-D,Lunar Orbiter 4,Orbiter,No,Success,Success,1960s,Lunar Orbiter,Orbital photographic mapping,1967,5,4,3,Thursday
+51,Surveyor 4,1967-07-14,1967,NASA,USA,Atlas LV-3C Centaur-D,Surveyor 4,Lander,No,Spacecraft failure,Failure,1960s,Surveyor,Contact lost before landing,1967,7,14,4,Friday
+52,Explorer 35,1967-07-19,1967,NASA,USA,Delta E1,Explorer 35,Orbiter,No,Success,Success,1960s,Explorer,Magnetospheric probe in lunar orbit,1967,7,19,2,Wednesday
+53,Lunar Orbiter 5,1967-08-01,1967,NASA,USA,Atlas SLV-3 Agena-D,Lunar Orbiter 5,Orbiter,No,Success,Success,1960s,Lunar Orbiter,Final Lunar Orbiter mission,1967,8,1,1,Tuesday
+54,Surveyor 5,1967-09-08,1967,NASA,USA,Atlas SLV-3C Centaur-D,Surveyor 5,Lander,No,Success,Success,1960s,Surveyor,Landed in Mare Tranquillitatis,1967,9,8,4,Friday
+55,Soyuz 7K-L1 No.4L,1967-09-28,1967,Lavochkin,Russia,Proton-K/D,Soyuz 7K-L1 No.4L,Flyby,No,Spacecraft failure,Failure,1960s,Soyuz,Tech demo for crewed missions; failed to reach orbit,1967,9,28,3,Thursday
+56,Surveyor 6,1967-11-07,1967,NASA,USA,Atlas SLV-3C Centaur-D,Surveyor 6,Lander,No,Success,Success,1960s,Surveyor,Soft landing; made brief hop from surface,1967,11,7,1,Tuesday
+57,Soyuz 7K-L1 No.5L,1967-11-22,1967,Lavochkin,Russia,Proton-K/D,Soyuz 7K-L1 No.5L,Flyby,No,Launch failure,Failure,1960s,Soyuz,Unable to achieve orbit,1967,11,22,2,Wednesday
+58,Surveyor 7,1968-01-07,1968,NASA,USA,Atlas SLV-3C Centaur-D,Surveyor 7,Lander,No,Success,Success,1960s,Surveyor,Final Surveyor mission near Tycho crater,1968,1,7,6,Sunday
+59,Luna E-6LS No.112,1968-02-07,1968,Lavochkin,Russia,Molniya-M,Luna E-6LS No.112,Orbiter,No,Launch failure,Failure,1960s,Luna,Third stage ran out of fuel,1968,2,7,2,Wednesday
+60,Luna 14,1968-04-07,1968,Lavochkin,Russia,Molniya-M,Luna 14,Orbiter,No,Success,Success,1960s,Luna,Tested communications for crewed missions,1968,4,7,6,Sunday
+61,Soyuz 7K-L1 No.7L,1968-04-23,1968,Lavochkin,Russia,Proton-K/D,Soyuz 7K-L1 No.7L,Flyby,No,Launch failure,Failure,1960s,Soyuz,Failed to orbit after second stage failure,1968,4,23,1,Tuesday
+62,Zond 5,1968-09-15,1968,Lavochkin,Russia,Proton-K/D,Zond 5,Flyby,No,Success,Success,1960s,Zond,First circumlunar mission with living creatures (tortoises),1968,9,15,6,Sunday
+63,Zond 6,1968-11-10,1968,Lavochkin,Russia,Proton-K/D,Zond 6,Flyby,No,Spacecraft failure,Failure,1960s,Zond,Tech demo; parachute failure on return,1968,11,10,6,Sunday
+64,Apollo 8,1968-12-21,1968,NASA,USA,Saturn V,Apollo 8,Crewed Orbiter,Yes,Success,Success,1960s,Apollo,First crewed mission to orbit the Moon,1968,12,21,5,Saturday
+65,Soyuz 7K-L1 No.13L,1969-01-20,1969,Lavochkin,Russia,Proton-K/D,Soyuz 7K-L1 No.13L,Flyby,No,Launch failure,Failure,1960s,Soyuz,Failed to orbit after engine failure,1969,1,20,0,Monday
+66,Luna E-8 No.201,1969-02-19,1969,Lavochkin,Russia,Proton-K/D,Luna E-8 No.201,Rover,No,Launch failure,Failure,1960s,Luna,First Lunokhod launch; vehicle disintegrated,1969,2,19,2,Wednesday
+67,Soyuz 7K-L1S No.3,1969-02-21,1969,OKB-1,Russia,N1,Soyuz 7K-L1S No.3,Orbiter,No,Launch failure,Failure,1960s,Soyuz,First N1 rocket launch; failed,1969,2,21,4,Friday
+68,Apollo 10,1969-05-18,1969,NASA,USA,Saturn V,Apollo 10,Crewed Orbiter,Yes,Success,Success,1960s,Apollo,Dress rehearsal for lunar landing,1969,5,18,6,Sunday
+69,Luna E-8-5 No.402,1969-06-14,1969,Lavochkin,Russia,Proton-K/D,Luna E-8-5 No.402,Sample Return,No,Launch failure,Failure,1960s,Luna,Intended sample return; did not reach orbit,1969,6,14,5,Saturday
+70,Soyuz 7K-L1S No.5,1969-07-03,1969,OKB-1,Russia,N1,Soyuz 7K-L1S No.5,Orbiter,No,Launch failure,Failure,1960s,Soyuz,N1 rocket; all engines shut down after liftoff,1969,7,3,3,Thursday
+71,Luna 15,1969-07-13,1969,Lavochkin,Russia,Proton-K/D,Luna 15,Sample Return,No,Spacecraft failure,Failure,1960s,Luna,Crashed during descent; concurrent with Apollo 11,1969,7,13,6,Sunday
+72,Apollo 11,1969-07-16,1969,NASA,USA,Saturn V,Apollo 11,Crewed Landing,Yes,Success,Success,1960s,Apollo,First crewed Moon landing; Neil Armstrong first human on Moon,1969,7,16,2,Wednesday
+73,Zond 7,1969-08-07,1969,Lavochkin,Russia,Proton-K/D,Zond 7,Flyby,No,Success,Success,1960s,Zond,Circumlunar mission with turtles,1969,8,7,3,Thursday
+74,Kosmos 300,1969-09-23,1969,Lavochkin,Russia,Proton-K/D,Kosmos 300,Sample Return,No,Launch failure,Failure,1960s,Luna,Failed to depart Earth orbit,1969,9,23,1,Tuesday
+75,Kosmos 305,1969-10-22,1969,Lavochkin,Russia,Proton-K/D,Kosmos 305,Sample Return,No,Launch failure,Failure,1960s,Luna,Failed to depart Earth orbit,1969,10,22,2,Wednesday
+76,Apollo 12,1969-11-14,1969,NASA,USA,Saturn V,Apollo 12,Crewed Landing,Yes,Success,Success,1960s,Apollo,Second crewed lunar landing,1969,11,14,4,Friday
+77,Luna E-8-5 No.405,1970-02-06,1970,Lavochkin,Russia,Proton-K/D,Luna E-8-5 No.405,Sample Return,No,Launch failure,Failure,1970s,Luna,Failed to orbit,1970,2,6,4,Friday
+78,Apollo 13,1970-04-11,1970,NASA,USA,Saturn V,Apollo 13,Crewed Landing,Yes,Spacecraft failure,Failure,1970s,Apollo,Landing aborted after oxygen tank explosion; crew returned safely,1970,4,11,5,Saturday
+79,Luna 16,1970-09-12,1970,Lavochkin,Russia,Proton-K/D,Luna 16,Sample Return,No,Success,Success,1970s,Luna,First robotic sample return mission,1970,9,12,5,Saturday
+80,Zond 8,1970-10-20,1970,Lavochkin,Russia,Proton-K/D,Zond 8,Flyby,No,Success,Success,1970s,Zond,Circumlunar technology demonstration,1970,10,20,1,Tuesday
+81,Luna 17,1970-11-10,1970,Lavochkin,Russia,Proton-K/D,Luna 17,Rover,No,Success,Success,1970s,Luna,Deployed Lunokhod 1 rover,1970,11,10,1,Tuesday
+82,Apollo 14,1971-01-31,1971,NASA,USA,Saturn V,Apollo 14,Crewed Landing,Yes,Success,Success,1970s,Apollo,Third crewed lunar landing,1971,1,31,6,Sunday
+83,Apollo 15,1971-07-26,1971,NASA,USA,Saturn V,Apollo 15,Crewed Landing,Yes,Success,Success,1970s,Apollo,Fourth crewed landing; first Lunar Roving Vehicle,1971,7,26,0,Monday
+84,PFS-1,1971-07-26,1971,NASA,USA,Saturn V,PFS-1,Orbiter,No,Success,Success,1970s,Apollo,Deployed from Apollo 15,1971,7,26,0,Monday
+85,Luna 18,1971-09-02,1971,Lavochkin,Russia,Proton-K/D,Luna 18,Sample Return,No,Spacecraft failure,Failure,1970s,Luna,Failed during descent to surface,1971,9,2,3,Thursday
+86,Luna 19,1971-09-28,1971,Lavochkin,Russia,Proton-K/D,Luna 19,Orbiter,No,Success,Success,1970s,Luna,Orbital mission,1971,9,28,1,Tuesday
+87,Luna 20,1972-02-14,1972,Lavochkin,Russia,Proton-K/D,Luna 20,Sample Return,No,Success,Success,1970s,Luna,Successful sample return from highlands,1972,2,14,0,Monday
+88,Apollo 16,1972-04-16,1972,NASA,USA,Saturn V,Apollo 16,Crewed Landing,Yes,Success,Success,1970s,Apollo,Fifth crewed lunar landing,1972,4,16,6,Sunday
+89,PFS-2,1972-04-16,1972,NASA,USA,Saturn V,PFS-2,Orbiter,No,Success,Success,1970s,Apollo,Deployed from Apollo 16,1972,4,16,6,Sunday
+90,Soyuz 7K-LOK No.1,1972-11-23,1972,OKB-1,Russia,N1,Soyuz 7K-LOK No.1,Orbiter,No,Launch failure,Failure,1970s,Soyuz,N1 rocket failure; intended to orbit Moon,1972,11,23,3,Thursday
+91,Apollo 17,1972-12-07,1972,NASA,USA,Saturn V,Apollo 17,Crewed Landing,Yes,Success,Success,1970s,Apollo,Sixth and last crewed landing; longest stay,1972,12,7,3,Thursday
+92,Luna 21,1973-01-08,1973,Lavochkin,Russia,Proton-K/D,Luna 21,Rover,No,Success,Success,1970s,Luna,Deployed Lunokhod 2 rover,1973,1,8,0,Monday
+93,Explorer 49,1973-06-10,1973,NASA,USA,Delta 1913,Explorer 49,Orbiter,No,Success,Success,1970s,Explorer,Radio astronomy from lunar orbit,1973,6,10,6,Sunday
+94,Mariner 10,1973-11-03,1973,NASA,USA,Atlas SLV-3D Centaur-D1A,Mariner 10,Flyby,No,Success,Success,1970s,Mariner,Mapped lunar north pole; en route to Venus/Mercury,1973,11,3,5,Saturday
+95,Luna 22,1974-05-29,1974,Lavochkin,Russia,Proton-K/D,Luna 22,Orbiter,No,Success,Success,1970s,Luna,Lunar orbital mission,1974,5,29,2,Wednesday
+96,Luna 23,1974-10-28,1974,Lavochkin,Russia,Proton-K/D,Luna 23,Sample Return,No,Partial failure,Partial Failure,1970s,Luna,Tipped over on landing; no sample return,1974,10,28,0,Monday
+97,Luna E-8-5M No.412,1975-10-16,1975,Lavochkin,Russia,Proton-K/D,Luna E-8-5M No.412,Sample Return,No,Launch failure,Failure,1970s,Luna,Failed to orbit,1975,10,16,3,Thursday
+98,Luna 24,1976-08-09,1976,Lavochkin,Russia,Proton-K/D,Luna 24,Sample Return,No,Success,Success,1970s,Luna,Last Soviet lunar mission; sample return from Mare Crisium,1976,8,9,0,Monday
+99,ISEE-3,1978-08-12,1978,NASA,USA,Delta 2914,ISEE-3,Flyby,No,Success,Success,1970s,Explorer,Five lunar flybys en route to comet,1978,8,12,5,Saturday
+100,Hiten,1990-01-24,1990,ISAS,Japan,Mu-3S-II,Hiten,Orbiter,No,Success,Success,1990s,Hiten,First Japanese lunar mission; later placed in orbit,1990,1,24,2,Wednesday
+101,Geotail,1992-07-24,1992,ISAS/NASA,Japan,Delta II 6925,Geotail,Flyby,No,Success,Success,1990s,Geotail,Series of flybys for orbital regulation,1992,7,24,4,Friday
+102,WIND,1994-11-01,1994,NASA,USA,Delta II 7925-10,WIND,Flyby,No,Success,Success,1990s,WIND,Two flybys en route to Lagrangian point,1994,11,1,1,Tuesday
+103,Clementine,1994-01-25,1994,USAF/NASA,USA,Titan II Star-37FM,Clementine,Orbiter,No,Success,Success,1990s,Clementine,Completed lunar mapping objectives,1994,1,25,1,Tuesday
+104,HGS-1,1997-12-24,1997,Hughes,USA,Proton-K/DM3,HGS-1,Flyby,No,Success,Success,1990s,Commercial,Communications satellite; two lunar flybys,1997,12,24,2,Wednesday
+105,Lunar Prospector,1998-01-07,1998,NASA,USA,Athena II,Lunar Prospector,Orbiter,No,Success,Success,1990s,Discovery,Found evidence of water ice at lunar poles,1998,1,7,2,Wednesday
+106,Nozomi,1998-07-04,1998,ISAS,Japan,M-V,Nozomi,Flyby,No,Success,Success,1990s,Nozomi,Two flybys en route to Mars,1998,7,4,5,Saturday
+107,WMAP,2001-06-30,2001,NASA,USA,Delta II 7425-10,WMAP,Flyby,No,Success,Success,2000s,WMAP,Flyby en route to L2 Lagrangian point,2001,6,30,5,Saturday
+108,SMART-1,2003-09-27,2003,ESA,Europe,Ariane 5G,SMART-1,Orbiter,No,Success,Success,2000s,SMART,First ESA lunar mission; ion propulsion,2003,9,27,5,Saturday
+109,STEREO,2006-10-26,2006,NASA,USA,Delta II 7925-10L,STEREO,Flyby,No,Success,Success,2000s,STEREO,Two spacecraft; lunar flyby to heliocentric orbit,2006,10,26,3,Thursday
+110,SELENE/Kaguya,2007-09-14,2007,JAXA,Japan,H-IIA 2022,Kaguya,Orbiter,No,Success,Success,2000s,SELENE,Major lunar orbiter with sub-satellites,2007,9,14,4,Friday
+111,Chang'e 1,2007-10-24,2007,CNSA,China,Long March 3A,Chang'e 1,Orbiter,No,Success,Success,2000s,Chang'e,First Chinese lunar mission,2007,10,24,2,Wednesday
+112,Chandrayaan-1,2008-10-22,2008,ISRO,India,PSLV-XL,Chandrayaan-1,Orbiter,No,Success,Success,2000s,Chandrayaan,First Indian lunar mission; discovered water molecules,2008,10,22,2,Wednesday
+113,LRO,2009-06-18,2009,NASA,USA,Atlas V 401,LRO,Orbiter,No,Success,Success,2000s,LRO,Detailed lunar mapping; still operational,2009,6,18,3,Thursday
+114,LCROSS,2009-06-18,2009,NASA,USA,Atlas V 401,LCROSS,Impactor,No,Success,Success,2000s,LCROSS,Confirmed water ice in permanently shadowed crater,2009,6,18,3,Thursday
+115,Chang'e 2,2010-10-01,2010,CNSA,China,Long March 3C,Chang'e 2,Orbiter,No,Success,Success,2010s,Chang'e,High-resolution imaging; later departed for asteroid,2010,10,1,4,Friday
+116,GRAIL,2011-09-10,2011,NASA,USA,Delta II 7920H,GRAIL,Orbiter,No,Success,Success,2010s,GRAIL,Gravity field mapping twin spacecraft,2011,9,10,5,Saturday
+117,LADEE,2013-09-07,2013,NASA,USA,Minotaur V,LADEE,Orbiter,No,Success,Success,2010s,LADEE,Lunar atmosphere and dust environment,2013,9,7,5,Saturday
+118,Chang'e 3,2013-12-02,2013,CNSA,China,Long March 3B,Chang'e 3,Lander,No,Success,Success,2010s,Chang'e,First Chinese soft landing; deployed Yutu rover,2013,12,2,0,Monday
+119,Chang'e 5-T1,2014-10-23,2014,CNSA,China,Long March 3C,Chang'e 5-T1,Orbiter,No,Success,Success,2010s,Chang'e,Re-entry capsule technology demonstration,2014,10,23,3,Thursday
+120,Queqiao,2018-05-21,2018,CNSA,China,Long March 4C,Queqiao,Relay Satellite,No,Success,Success,2010s,Chang'e,Relay satellite for far side missions,2018,5,21,0,Monday
+121,Chang'e 4,2018-12-08,2018,CNSA,China,Long March 3B,Chang'e 4,Lander,No,Success,Success,2010s,Chang'e,First landing on far side of the Moon; Yutu-2 rover,2018,12,8,5,Saturday
+122,Beresheet,2019-02-22,2019,SpaceIL,Israel,Falcon 9,Beresheet,Lander,No,Spacecraft failure,Failure,2010s,Beresheet,First Israeli and first private lunar lander; crashed,2019,2,22,4,Friday
+123,Chandrayaan-2,2019-07-22,2019,ISRO,India,LVM3,Chandrayaan-2,Orbiter,No,Partial failure,Partial Failure,2010s,Chandrayaan,Orbiter succeeded; Vikram lander crashed,2019,7,22,0,Monday
+124,Chang'e 5,2020-11-24,2020,CNSA,China,Long March 5,Chang'e 5,Sample Return,No,Success,Success,2020s,Chang'e,First Chinese sample return; 1.731 kg of lunar material,2020,11,24,1,Tuesday
+125,CAPSTONE,2022-06-28,2022,NASA,USA,Electron,CAPSTONE,Orbiter,No,Success,Success,2020s,Artemis,CubeSat testing NRHO for Lunar Gateway,2022,6,28,1,Tuesday
+126,Danuri,2022-08-05,2022,KARI,South Korea,Falcon 9,Danuri,Orbiter,No,Success,Success,2020s,KPLO,First South Korean lunar orbiter,2022,8,5,4,Friday
+127,Artemis I,2022-11-16,2022,NASA,USA,SLS Block 1,Orion,Crewed Orbiter,No,Success,Success,2020s,Artemis,Uncrewed test of Orion spacecraft; lunar DRO,2022,11,16,2,Wednesday
+128,Hakuto-R M1,2022-12-11,2022,ispace,Japan,Falcon 9,Hakuto-R,Lander,No,Spacecraft failure,Failure,2020s,Hakuto-R,First commercial lunar landing attempt by ispace; crashed,2022,12,11,6,Sunday
+129,Chandrayaan-3,2023-07-14,2023,ISRO,India,LVM3,Chandrayaan-3,Lander,No,Success,Success,2020s,Chandrayaan,First Indian lunar landing; south polar region,2023,7,14,4,Friday
+130,Luna 25,2023-08-10,2023,Roscosmos,Russia,Soyuz-2.1b/Fregat,Luna 25,Lander,No,Spacecraft failure,Failure,2020s,Luna,First Russian mission since 1976; crashed during orbit maneuver,2023,8,10,3,Thursday
+131,SLIM,2023-09-07,2023,JAXA,Japan,H-IIA,SLIM,Lander,No,Success,Success,2020s,SLIM,Precision landing; first Japanese soft landing,2023,9,7,3,Thursday
+132,Peregrine M1,2024-01-08,2024,Astrobotic,USA,Vulcan Centaur,Peregrine,Lander,No,Spacecraft failure,Failure,2020s,CLPS,Propellant leak; unable to attempt landing,2024,1,8,0,Monday
+133,IM-1,2024-02-15,2024,Intuitive Machines,USA,Falcon 9,Nova-C Odysseus,Lander,No,Success,Success,2020s,CLPS,First private spacecraft to soft land on Moon,2024,2,15,3,Thursday
+134,Queqiao-2,2024-03-20,2024,CNSA,China,Long March 8,Queqiao-2,Relay Satellite,No,Success,Success,2020s,Chang'e,Relay satellite for future far side missions,2024,3,20,2,Wednesday
+135,Chang'e 6,2024-05-03,2024,CNSA,China,Long March 5,Chang'e 6,Sample Return,No,Success,Success,2020s,Chang'e,First sample return from far side of Moon,2024,5,3,4,Friday
+136,JUICE,2023-04-14,2023,ESA,Europe,Ariane 5 ECA,JUICE,Flyby,No,Success,Success,2020s,JUICE,Flyby en route to Jupiter,2023,4,14,4,Friday
+137,Blue Ghost M1,2025-01-15,2025,Firefly Aerospace,USA,Falcon 9,Blue Ghost,Lander,No,Success,Success,2020s,CLPS,Successful landing in Mare Crisium,2025,1,15,2,Wednesday
+138,Hakuto-R M2,2025-01-15,2025,ispace,Japan,Falcon 9,Hakuto-R M2,Lander,No,Spacecraft failure,Failure,2020s,Hakuto-R,Second ispace mission; crashed during landing,2025,1,15,2,Wednesday
+139,IM-2,2025-02-27,2025,Intuitive Machines,USA,Falcon 9,Nova-C Athena,Lander,No,Partial failure,Partial Failure,2020s,CLPS,Landed near south pole; partial payload delivery issues,2025,2,27,3,Thursday
+140,Artemis II,2026-04-01,2026,NASA,USA,SLS Block 1,Orion,Crewed Flyby,Yes,Success,Success,2020s,Artemis,First crewed lunar flyby since Apollo 17; 4 astronauts; record distance from Earth,2026,4,1,2,Wednesday
